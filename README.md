@@ -1,11 +1,11 @@
 ## Oi, eu sou o Kaléu 👋
 
-Sou de Sorocaba (SP), estudante de **Análise de Dados de Alta Performance** na Cruzeiro do Sul Virtual
+Sou estudante de **Análise de Dados de Alta Performance** na Cruzeiro do Sul Virtual
 (previsão de formatura em 2027) e estou buscando minha primeira oportunidade em **TI**: estágio,
 suporte técnico ou dados.
 
 Antes disso trabalhei cerca de 4 anos nas áreas administrativa, comercial e de logística
-(JAT Transportes, Sinctronics/Flextronics e YKK do Brasil), onde usei bastante Excel, sistemas ERP e Jira.
+, onde usei bastante Excel, sistemas ERP e Jira.
 
 ### O que estou estudando
 - C# e .NET
