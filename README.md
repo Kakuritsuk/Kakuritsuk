@@ -10,7 +10,6 @@ Antes disso trabalhei cerca de 4 anos nas áreas administrativa, comercial e de 
 ### O que estou estudando
 - C# e .NET
 - Excel (tabelas dinâmicas, PROCV) e análise de dados
-- SQL e Python (começando)
 - Windows, redes e suporte técnico
 
 ### Projeto em destaque
